@@ -1,14 +1,5 @@
-import os
-import shutil
-
-
-def main():
-    here = os.path.dirname(os.path.abspath(__file__))
-    os.umask(0o022)
-    os.makedirs("/output", exist_ok=True)
-    shutil.copyfile(os.path.join(here, "entry.png"), "/output/entry.png")
-    os.chmod("/output/entry.png", 0o644)
-
-
-if __name__ == "__main__":
-    main()
+import os, shutil
+os.makedirs("/output", exist_ok=True)
+src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "entry.png")
+assert 0 < os.path.getsize(src) <= 1048576, "entry.png must fit the 1 MiB gate"
+shutil.copyfile(src, "/output/entry.png")
