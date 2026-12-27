@@ -1,3 +1,3 @@
-# Hamster vs. Croissant: The Wordless Rescue
+# Hamster vs. Croissant: The Wordless Rescue (r3)
 
-Wordless comedy image entry: `main.py` (stdlib only) copies the pre-drawn `entry.png` (1024x1024) to `/output/entry.png`. A tiny determined hamster drags an enormous croissant across a cozy kitchen counter; no speech, captions, or lettering.
+Wordless square illustration: tiny hamster hauling a giant croissant, cat paw incoming. `python3 main.py` copies `entry.png` to `/output/entry.png`.
